@@ -21,6 +21,7 @@
 | 3 | Configuration et utilisation de VNC | Mahuna Olympe ATCHATIN | [TP3_VNC_rapport.md](markdown/TP3_VNC_rapport.md) |
 | 4 | Mise en place d’un accès noVNC via un navigateur web | Mahuna Olympe ATCHATIN | [TP4_noVNC_rapport.md](markdown/TP4_noVNC_rapport.md) |
 | 5 | Mise en place d’un serveur DHCP (Kea) | Mahuna Olympe ATCHATIN | [TP5_DHCP_rapport.md](markdown/TP5_DHCP_rapport.md) |
+| 7 | Mise en place d’un service DNS (BIND9) | Mahuna Olympe ATCHATIN | [TP7_DNS_rapport.md](markdown/TP7_DNS_rapport.md) |
 
 ## Organisation du dépôt
 
