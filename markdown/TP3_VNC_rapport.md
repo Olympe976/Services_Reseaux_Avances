@@ -1,21 +1,5 @@
 # TP-3 : Configuration et utilisation de VNC
 
-![Logo UCAD](images/TP3/01-logo-ucad.png)
-
-**Université Cheikh Anta Diop**  
-**École Supérieure Polytechnique**  
-**Département Génie Informatique**  
-**Année universitaire 2026-2027**  
-**Licence Génie Logiciel et Systèmes d’Information (LGLSI, 3e année)**  
-**Services Réseaux Avancés**  
-**Travaux pratiques**
-
-## Informations
-
-- **Classe :** L3 GLSI A
-- **Étudiant :** Mahuna Olympe ATCHATIN
-- **Enseignant :** Dr Keba GUEYE
-
 ## Partie 1 : Installation et configuration du serveur VNC
 
 ### 1. Mise à jour de la machine

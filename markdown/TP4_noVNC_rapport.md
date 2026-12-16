@@ -1,21 +1,5 @@
 # TP-4 : Mise en place d’un accès noVNC pour le contrôle à distance via un navigateur web
 
-![Logo UCAD](images/TP4/01-logo-ucad.png)
-
-**Université Cheikh Anta Diop**  
-**École Supérieure Polytechnique**  
-**Département Génie Informatique**  
-**Année universitaire 2026-2027**  
-**Licence Génie Logiciel et Systèmes d’Information (LGLSI, 3e année)**  
-**Services Réseaux Avancés**  
-**Travaux pratiques**
-
-## Informations
-
-- **Classe :** L3 GLSI A
-- **Étudiant :** Mahuna Olympe ATCHATIN
-- **Enseignant :** Dr Keba GUEYE
-
 ## Étape 1 : Installation du serveur VNC et de noVNC
 
 ### 1. Mise à jour du système

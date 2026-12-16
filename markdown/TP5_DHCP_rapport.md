@@ -1,21 +1,5 @@
 # TP-5 : Mise en place d’un serveur DHCP
 
-![Logo UCAD](images/TP5/01-logo-ucad.png)
-
-**Université Cheikh Anta Diop**  
-**École Supérieure Polytechnique**  
-**Département Génie Informatique**  
-**Année universitaire 2026-2027**  
-**Licence Génie Logiciel et Systèmes d’Information (LGLSI, 3e année)**  
-**Services Réseaux Avancés**  
-**Travaux pratiques**
-
-## Informations
-
-- **Classe :** L3 GLSI A
-- **Étudiant :** Mahuna Olympe ATCHATIN
-- **Enseignant :** Dr Keba GUEYE
-
 ## Environnement de travail
 
 ### Machines utilisées

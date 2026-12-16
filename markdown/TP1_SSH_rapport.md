@@ -1,23 +1,5 @@
 # TP-1 : Mise en place du protocole SSH
 
-![Logo UCAD](images/TP1/01-logo-ucad.png)
-
-**Université Cheikh Anta Diop**  
-**École Supérieure Polytechnique**  
-**Département Génie Informatique**  
-**Année universitaire 2026-2027**  
-**Licence Génie Logiciel et Systèmes d’Information (LGLSI, 3e année)**  
-**Services Réseaux Avancés**  
-**Travaux pratiques**
-
-## Informations
-
-- **Classe :** L3 GLSI A
-- **Membres du binôme :**
-  - Mahuna Olympe ATCHATIN
-  - Adja Sira Diop
-- **Enseignant :** Dr Keba GUEYE
-
 ## Environnement
 
 Pour ce TP, deux machines virtuelles ont servi de serveurs. Dans les deux cas, le client est sous Windows.
