@@ -6,3 +6,8 @@
 # Fichiers temporaires de Word
 ~$*
 ~*.tmp
+
+# Export brut des configurations et cles (jamais versionnes)
+config-export/
+*.key
+tsig.key

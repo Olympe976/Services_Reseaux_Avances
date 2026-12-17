@@ -208,7 +208,7 @@ Pour vérifier la réservation, on libère l’adresse du client (`dhclient -r`)
 
 ```sql
 CREATE DATABASE kea;
-CREATE USER 'kea'@'localhost' IDENTIFIED BY 'passer123';
+CREATE USER 'kea'@'localhost' IDENTIFIED BY '********';
 GRANT ALL PRIVILEGES ON kea.* TO 'kea'@'localhost';
 FLUSH PRIVILEGES;
 USE kea;
@@ -241,7 +241,7 @@ La commande `kea-admin db-init` crée dans la base `kea`, vide jusque-là, toute
       "type": "mysql",
       "name": "kea",
       "user": "kea",
-      "password": "passer123",
+      "password": "********",
       "host": "localhost",
       "port": 3306
     },
@@ -322,7 +322,7 @@ On ajoute dans `kea-dhcp4.conf` un socket de contrôle de type `unix` (`/run/kea
       "type": "mysql",
       "name": "kea",
       "user": "kea",
-      "password": "passer123",
+      "password": "********",
       "host": "127.0.0.1",
       "port": 3306
     },

@@ -1,0 +1,24 @@
+//
+// Do any local configuration here
+//
+
+// Consider adding the 1918 zones here, if they are not used in your
+// organization
+//include "/etc/bind/zones.rfc1918";
+include "/etc/bind/tsig.key";
+
+server 192.168.10.10 {
+    keys { cle-ns1-ns2; };
+};
+
+zone "groupe10.lab" {
+    type slave;
+    file "/var/cache/bind/db.groupe10.lab";
+    masters { 192.168.10.10; };
+};
+
+zone "10.168.192.in-addr.arpa" {
+    type slave;
+    file "/var/cache/bind/db.192.168.10";
+    masters { 192.168.10.10; };
+};

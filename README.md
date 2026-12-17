@@ -27,3 +27,20 @@
 
 - `markdown/TPn_<SUJET>_rapport.md` : rapport du TP n
 - `markdown/images/TPn/` : captures d'écran du TP n
+- `config/<service>/` : fichiers de configuration des services
+
+## Fichiers de configuration
+
+| Fichier dans le dépôt | Service | Machine et rôle | Chemin d’origine sur la machine |
+|---|---|---|---|
+| [config/dhcp-kea/kea-dhcp4.conf](config/dhcp-kea/kea-dhcp4.conf) | DHCP (Kea) | amo-srv1 / dhcp 192.168.10.5 | `/etc/kea/kea-dhcp4.conf` |
+| [config/dns-bind/ns1-primaire/named.conf.options](config/dns-bind/ns1-primaire/named.conf.options) | DNS (BIND9), serveur primaire | amo-srv1 / ns1 192.168.10.10 | `/etc/bind/named.conf.options` |
+| [config/dns-bind/ns1-primaire/named.conf.local](config/dns-bind/ns1-primaire/named.conf.local) | DNS (BIND9), serveur primaire | amo-srv1 / ns1 192.168.10.10 | `/etc/bind/named.conf.local` |
+| [config/dns-bind/ns1-primaire/zones/db.groupe10.lab](config/dns-bind/ns1-primaire/zones/db.groupe10.lab) | DNS (BIND9), zone directe `groupe10.lab` | amo-srv1 / ns1 192.168.10.10 | `/etc/bind/zones/db.groupe10.lab` |
+| [config/dns-bind/ns1-primaire/zones/db.192.168.10](config/dns-bind/ns1-primaire/zones/db.192.168.10) | DNS (BIND9), zone inverse `10.168.192.in-addr.arpa` | amo-srv1 / ns1 192.168.10.10 | `/etc/bind/zones/db.192.168.10` |
+| [config/dns-bind/ns2-secondaire/named.conf.options](config/dns-bind/ns2-secondaire/named.conf.options) | DNS (BIND9), serveur secondaire | amo-cl2 / ns2 192.168.10.11 | `/etc/bind/named.conf.options` |
+| [config/dns-bind/ns2-secondaire/named.conf.local](config/dns-bind/ns2-secondaire/named.conf.local) | DNS (BIND9), serveur secondaire | amo-cl2 / ns2 192.168.10.11 | `/etc/bind/named.conf.local` |
+| [config/acces-ssh/sshd_config](config/acces-ssh/sshd_config) | SSH (OpenSSH) | amo-srv1 (toutes ses adresses) / srv-web 192.168.10.20 dans le TP DNS | `/etc/ssh/sshd_config` |
+
+Le mot de passe de la base Kea est masqué (`********`) et la clé TSIG (`/etc/bind/tsig.key`) n’est pas versionnée.
+Les fichiers sont mis à jour à chaque TP, et l’historique Git garde les versions précédentes.

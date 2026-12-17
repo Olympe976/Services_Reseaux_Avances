@@ -1,0 +1,27 @@
+$TTL 86400
+@   IN  SOA  ns1.groupe10.lab. admin.groupe10.lab. (
+             2026121602 ; Serial
+             3600       ; Refresh
+             900        ; Retry
+             604800     ; Expire
+             3600 )     ; Negative Cache TTL
+
+; Serveurs de noms
+@        IN  NS     ns1.groupe10.lab.
+@        IN  NS     ns2.groupe10.lab.
+
+; Messagerie et texte
+@        IN  MX 10  srv-web.groupe10.lab.
+@        IN  TXT    "TP DNS groupe10 L3 GLSI ESP UCAD"
+
+; Machines
+ns1      IN  A      192.168.10.10
+ns2      IN  A      192.168.10.11
+dhcp     IN  A      192.168.10.5
+srv-web  IN  A      192.168.10.20
+client1  IN  A      192.168.10.50
+
+; Alias
+ssh      IN  CNAME  srv-web
+novnc    IN  CNAME  srv-web
+www      IN  CNAME  srv-web

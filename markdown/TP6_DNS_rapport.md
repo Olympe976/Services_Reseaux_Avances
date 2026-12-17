@@ -266,7 +266,7 @@ Le serveur Kea mis en place lors du [TP DHCP](TP5_DHCP_rapport.md) distribuait e
       "type": "mysql",
       "name": "kea",
       "user": "kea",
-      "password": "passer123",
+      "password": "********",
       "host": "127.0.0.1",
       "port": 3306
     },

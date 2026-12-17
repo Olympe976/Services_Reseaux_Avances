@@ -38,11 +38,13 @@ On démarre le serveur VNC pour créer la configuration initiale.
 
 ![Initialisation du serveur VNC](images/TP3/06-initialisation-vnc.png)
 
-Le port 5901 étant déjà occupé, on utilise le 5902.
+Le display :1 est déjà pris par un serveur X11 (`A X11 server is already running for display :1`) : on initialise donc le serveur sur le display :2 (port 5902), ce qui permet de définir le mot de passe VNC.
 
 ### 5. Arrêter le serveur pour la configuration avancée
 
 ![Arrêt du serveur VNC](images/TP3/07-arret-serveur-vnc.png)
+
+Le serveur :2 s’était déjà arrêté de lui-même : `vncserver -kill` répond qu’aucun serveur VNC ne tourne.
 
 ### 6. Personnaliser le fichier de configuration
 
@@ -68,6 +70,8 @@ Sur Ubuntu 24.04, TigerVNC considère que la session graphique dure aussi longte
 
 ![Fichier xstartup corrigé](images/TP3/11-xstartup-corrige.png)
 
+Au moment de la relance, `vncserver -list` ne montre plus aucune session : le display :1 est libre. On lance donc le serveur sur `:1` (port 5901), qui sert pour toute la suite du TP.
+
 ![Relance du serveur VNC](images/TP3/12-serveur-vnc-lance.png)
 
 Le serveur est maintenant lancé.
@@ -76,9 +80,9 @@ Le serveur est maintenant lancé.
 
 ### 1. Installation du client VNC sur la machine cliente
 
-On installe VNC Viewer sur la machine cliente Windows.
+On installe TigerVNC Viewer sur la machine cliente Windows, puis on l’ouvre.
 
-![Installation du client VNC sur Windows](images/TP3/13-installation-client-vnc.png)
+![Fenêtre de TigerVNC Viewer sur Windows](images/TP3/13-installation-client-vnc.png)
 
 ### 2. Connexion au serveur
 
@@ -113,7 +117,14 @@ Une fois connecté, l’environnement de bureau du serveur apparaît. On peut al
 
 ### 1. Configuration du tunnel SSH
 
-Avant de créer le tunnel, on relance le serveur VNC avec l’option par défaut `localhost` à `yes`. Puis on crée le tunnel SSH.
+Avant de créer le tunnel, on relance le serveur VNC avec l’option par défaut `localhost` à `yes` :
+
+```bash
+vncserver -kill :1
+vncserver :1 -geometry 1600x900
+```
+
+Puis on crée le tunnel SSH.
 
 ![Création du tunnel SSH](images/TP3/19-tunnel-ssh.png)
 
@@ -127,6 +138,6 @@ On renseigne ensuite le mot de passe du serveur VNC et l’écran de la VM s’a
 
 ### 3. Vérifier le chiffrement
 
-En consultant les journaux SSH, on constate que la connexion est bien chiffrée.
+Dans `/var/log/auth.log`, on voit la connexion SSH de 192.168.56.105 acceptée par clé publique : le flux VNC passe donc dans cette session SSH, qui est chiffrée.
 
 ![Journaux SSH montrant la connexion chiffrée](images/TP3/22-journaux-ssh.png)

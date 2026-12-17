@@ -18,13 +18,13 @@ Le serveur VNC est déjà installé sur le serveur : pas besoin de le réinstall
 
 ### 3. Installation de noVNC
 
-D’abord, on installe git :
+D’abord, on installe git ; il est en fait déjà présent dans sa version la plus récente :
 
 ```bash
 sudo apt install git -y
 ```
 
-![Installation de git](images/TP4/04-installation-git.png)
+![git déjà installé](images/TP4/04-installation-git.png)
 
 Ensuite, on clone le dépôt git de noVNC dans le dossier `/opt`.
 
@@ -85,7 +85,7 @@ On se connecte ensuite avec le mot de passe du serveur VNC, et l’interface du 
 
 ![Bureau du serveur dans le navigateur](images/TP4/14-bureau-navigateur.png)
 
-## Étape 5 : Sécuriser la connexion avec un tunnel SSH (optionnel)
+## Étape 4 : Sécuriser la connexion avec un tunnel SSH (optionnel)
 
 On crée un tunnel SSH :
 
@@ -99,7 +99,7 @@ On accède ensuite à noVNC depuis le navigateur avec l’adresse `http://localh
 
 ![Accès à noVNC via le tunnel SSH](images/TP4/16-acces-localhost.png)
 
-## Étape 6 : Tests et vérification
+## Étape 5 : Tests et vérification
 
 ### 1. Connexion VNC
 
